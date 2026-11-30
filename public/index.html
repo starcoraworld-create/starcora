@@ -21,11 +21,10 @@
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="sky.css">
-<link rel="stylesheet" href="teaser.css">
+<link rel="stylesheet" href="home.css">
 <link rel="stylesheet" href="grimoire.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="grimoire.css"></noscript>
 </head>
 <body class="parch">
-<div class="flash"></div>
 <header class="site-header">
   <nav class="menu left" aria-label="Main"><a href="index.html" aria-current="page"><img class="ni" src="assets/nav/home.webp" alt="" width="48" height="48">Home</a><a href="stories.html"><img class="ni" src="assets/nav/stories.webp" alt="" width="48" height="48">Storybooks</a><a href="videos.html"><img class="ni" src="assets/nav/videos.webp" alt="" width="48" height="48">Videos</a><a href="art.html"><img class="ni" src="assets/nav/art.webp" alt="" width="48" height="48">Art</a></nav>
   <a class="brand" href="index.html" aria-label="Starcora home"><img src="assets/logo-cream.webp" alt="Starcora" width="240" height="60" fetchpriority="high"></a>
@@ -35,49 +34,18 @@
   <script>(function(){var b=document.querySelector('.menu-btn'),p=document.getElementById('menu-panel');function set(o){b.setAttribute('aria-expanded',o);p.hidden=!o}b.addEventListener('click',function(e){e.stopPropagation();set(p.hidden)});document.addEventListener('click',function(e){if(!p.hidden&&!p.contains(e.target))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
 </header>
 <main>
-<section class="hero" aria-label="The Starcora sky. Choose an island: storybooks, colouring pages, story videos, activities, print and play or games.">
-  <div class="sky"></div>
-  <div class="stars" aria-hidden="true"><i style="left:25.2%;top:19.1%;--s:0.74;--d:0.8s"></i><i style="left:9.3%;top:31.1%;--s:1.05;--d:4.0s"></i><i style="left:74.9%;top:23.9%;--s:0.82;--d:1.4s"></i><i style="left:19.2%;top:19.2%;--s:0.63;--d:4.6s"></i><i style="left:80.9%;top:47.3%;--s:0.98;--d:1.0s"></i><i style="left:32.1%;top:40.1%;--s:0.94;--d:4.3s"></i><i style="left:85.7%;top:18.5%;--s:0.86;--d:3.4s"></i><i style="left:50.6%;top:22.1%;--s:0.78;--d:0.4s"></i><i style="left:90.9%;top:49.6%;--s:0.83;--d:1.5s"></i><i style="left:88.4%;top:37.9%;--s:1.03;--d:4.2s"></i><i style="left:50.8%;top:31.6%;--s:0.86;--d:2.2s"></i><i style="left:18.2%;top:27.2%;--s:0.99;--d:0.2s"></i><i style="left:7.4%;top:40.1%;--s:0.67;--d:2.7s"></i><i style="left:47.3%;top:28.7%;--s:1.10;--d:1.0s"></i></div>
-  <div class="islands">
-    <a class="island i1" href="stories.html" style="--x:17%;--y:53%;--w:min(24vw,370px);--bob:6.5s;--delay:.2s" aria-label="Storybooks: interactive kids stories and story games">
-      <img src="assets/island-stories.webp" srcset="assets/island-stories-400.webp 400w, assets/island-stories.webp 700w" sizes="(max-width:760px) 54vw, 31vw" decoding="async" alt="Storybook island: a glowing open book on a floating island, for interactive kids stories" width="700" height="578">
-      <span class="name">Storybooks</span>
-    </a>
-    <a class="island i2" href="art.html" style="--x:83%;--y:52%;--w:min(20vw,310px);--bob:7.4s;--delay:.7s" aria-label="Art: free colouring pages for kids">
-      <img src="assets/island-art.webp" srcset="assets/island-art-400.webp 400w, assets/island-art.webp 700w" sizes="(max-width:760px) 54vw, 31vw" decoding="async" alt="Art island: an easel and paint pots on a floating island, for free colouring pages" width="700" height="610">
-      <span class="name">Art</span>
-    </a>
-    <a class="island i3" href="videos.html" style="--x:60%;--y:23%;--w:min(14vw,210px);--bob:8.2s;--delay:1.1s" aria-label="Story videos for kids">
-      <img src="assets/island-videos.webp" srcset="assets/island-videos-400.webp 400w, assets/island-videos.webp 700w" sizes="(max-width:760px) 54vw, 31vw" decoding="async" alt="Video island: a cinema screen and cushions on a floating island, for kids story videos" width="700" height="603">
-      <span class="name">Videos</span>
-    </a>
-    <a class="island i4" href="activities/index.html" style="--x:63%;--y:74%;--w:min(17vw,250px);--bob:7.8s;--delay:.9s" aria-label="Activities: free printable crafts for kids">
-      <img src="assets/island-activities.webp" srcset="assets/island-activities-400.webp 400w, assets/island-activities.webp 718w" sizes="(max-width:760px) 54vw, 31vw" decoding="async" alt="Activities island: a craft table with crayons, paper and bunting on a floating island, for printable kids activities" width="718" height="602">
-      <span class="name">Activities</span>
-    </a>
-    <a class="island i5" href="printables/index.html" style="--x:37%;--y:74%;--w:min(17vw,250px);--bob:7.1s;--delay:1.3s" aria-label="Print and Play: free printable storybooks with puzzles">
-      <img src="assets/island-printables.webp" srcset="assets/island-printables-400.webp 400w, assets/island-printables.webp 716w" sizes="(max-width:760px) 54vw, 31vw" decoding="async" alt="Print and Play island: puzzle pages pegged on a washing line, booklets and a giant pencil on a floating island, for printable storybooks" width="716" height="576">
-      <span class="name">Print &amp; Play</span>
-    </a>
-    <a class="island i6" href="games/index.html" style="--x:40%;--y:23%;--w:min(14vw,210px);--bob:8.6s;--delay:1.5s" aria-label="Games: free online games for kids">
-      <img src="assets/island-games.webp" srcset="assets/island-games-400.webp 400w, assets/island-games.webp 733w" sizes="(max-width:760px) 54vw, 31vw" decoding="async" alt="Games island: a giant games console on a floating island, for free kids games" width="733" height="562">
-      <span class="name">Games</span>
-    </a>
-  </div>
-  <button class="tz-pill" type="button" data-tz-open hidden aria-label="Watch how the storybooks work (16 seconds)"><img src="assets/video/starcora-storybooks-teaser-thumb.webp" width="96" height="96" alt=""><span class="pl"><svg viewBox="0 0 10 10" fill="currentColor"><path d="M2 1l7 4-7 4z"/></svg></span>See how it works</button>
-  <p class="hint">Tap an island</p>
+<section class="nh" aria-labelledby="hero-t">
+  <h1 id="hero-t">Free stories, games and colouring for kids 4 to 7</h1>
+  <p class="sub">Watch how it works, or swipe to explore</p>
+  <div class="car" role="region" aria-label="Things to do on Starcora" tabindex="0"><div class="slide"><span class="isl"><button class="vid2" type="button" aria-label="Play the Starcora storybooks video with sound"><video muted loop playsinline preload="none" poster="assets/video/starcora-storybooks-teaser-poster.webp" data-src="assets/video/starcora-storybooks-teaser-960.mp4"></video><b>See how it works</b></button></span><a class="cta" href="books/book-0/index.html?shelf=1"><span>Start with Book 0</span></a><p>Stories that read aloud, with games on every spread</p></div><div class="slide"><a class="isl" href="stories.html" tabindex="-1" aria-hidden="true"><img src="assets/island-stories-400.webp" width="400" height="330" alt="" loading="lazy"></a><a class="cta" href="stories.html"><span>All the storybooks</span></a><p>Interactive storybooks, a new one every Friday</p></div><div class="slide"><a class="isl" href="games/index.html" tabindex="-1" aria-hidden="true"><img src="assets/island-games-400.webp" width="400" height="307" alt="" loading="lazy"></a><a class="cta" href="games/index.html"><span>Play a game</span></a><p>Play Oro's robot doctor game</p></div><div class="slide"><a class="isl" href="activities/index.html" tabindex="-1" aria-hidden="true"><img src="assets/island-activities-400.webp" width="400" height="335" alt="" loading="lazy"></a><a class="cta" href="activities/index.html"><span>Make a craft</span></a><p>Easy crafts with things at home</p></div><div class="slide"><a class="isl" href="printables/index.html" tabindex="-1" aria-hidden="true"><img src="assets/island-printables-400.webp" width="400" height="322" alt="" loading="lazy"></a><a class="cta" href="printables/index.html"><span>Print a book</span></a><p>Storybooks with puzzles to do at the table</p></div><div class="slide"><a class="isl" href="videos.html" tabindex="-1" aria-hidden="true"><img src="assets/island-videos-400.webp" width="400" height="345" alt="" loading="lazy"></a><a class="cta" href="videos.html"><span>Watch a story</span></a><p>The storybooks as short videos</p></div><div class="slide"><a class="isl" href="art.html" tabindex="-1" aria-hidden="true"><img src="assets/island-art-400.webp" width="400" height="349" alt="" loading="lazy"></a><a class="cta" href="art.html"><span>Colour a picture</span></a><p>Print it, or paint it on screen</p></div></div>
+  <div class="pick"><button type="button" class="ar pv" aria-label="Previous">&lsaquo;</button><div class="trk" aria-hidden="true"><i></i></div><button type="button" class="ar nx" aria-label="Next">&rsaquo;</button></div>
+  <p class="swipe">Swipe or use the arrows to see more</p>
 </section>
-<div class="tz-card" id="tzCard">
-  <button class="tz tz-small" type="button" data-src="assets/video/starcora-storybooks-teaser-960.mp4" data-src-big="assets/video/starcora-storybooks-teaser-1280.mp4" data-avoid=".island img,.island .name,.hint" data-sides="right,left" aria-label="Watch how the storybooks work, with sound (16 seconds)">
-    <span class="frame" style="background-image:url(assets/video/starcora-storybooks-teaser-poster.webp)"><video muted loop playsinline preload="none" poster="assets/video/starcora-storybooks-teaser-poster.webp" aria-hidden="true"></video>
-    <span class="chip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Tap for sound</span></span>
-    <span class="cap">The storybooks read to you, then you play!</span>
-  </button>
-</div>
+
 <span class="startrail first" role="presentation"></span>
 <section class="intro split" aria-labelledby="intro-t">
   <div class="lead-col">
-    <h1 id="intro-t">Kids stories, games and colouring from a magical twilight world</h1>
+    <h2 id="intro-t">Kids stories, games and colouring from a magical twilight world</h2>
     <p>Starcora is home to Sola, Oro and Rose. Every island in the sky holds something new for children aged 4 to 7: read along and solve puzzles in the storybooks, colour a page on screen or on paper, and watch the stories come to life.</p>
     <ul class="starlist">
       <li><b>Interactive storybooks:</b> read-along kids stories with a little game on every page, for listening, early reading and problem solving.</li>
@@ -147,8 +115,7 @@
   <div><a class="mail" href="mailto:hello@starcora.world">hello@starcora.world</a></div>
   <div>&copy; 2026 Starcora</div>
 </footer>
-<script src="sky.js"></script>
-<script src="teaser.js" defer></script>
+<script src="home.js" defer></script>
 <script src="names.js"></script>
 <div id="pinimg" hidden><img data-src="assets/pins/pin-home.jpg" width="1000" height="1500" alt="Starcora: free stories, story games and colouring pages for kids aged 4 to 7. A new interactive storybook every Friday." data-pin-description="Starcora: free stories, story games and colouring pages for kids aged 4 to 7. A new interactive storybook every Friday."></div>
 <script>addEventListener("load",function(){setTimeout(function(){var i=document.querySelector("#pinimg img");if(i&&!i.src)i.src=i.dataset.src},1200)})</script>
