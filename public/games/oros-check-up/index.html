@@ -23,11 +23,15 @@
 html,body{margin:0;padding:0}
 .sc-back{position:fixed;z-index:2147482000;left:calc(12px + env(safe-area-inset-left,0px));top:calc(12px + env(safe-area-inset-top,0px));width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(251,243,228,.92);color:#3A2438;box-shadow:0 4px 14px rgba(0,0,0,.35);text-decoration:none}
 .sc-back svg{width:22px;height:22px}
-@media (max-width:640px){.sc-back{display:none}}
+/* Phones: home button top right, the same size and look as the game's X. Hidden while a level is open (the X takes you to the menu). */
+@media (max-width:640px){.sc-back{left:auto;right:calc(12px + env(safe-area-inset-right,0px));top:calc(11px + env(safe-area-inset-top,0px));width:46px;height:46px;background:#33243F;color:#F3E6C8;box-shadow:inset 0 0 0 2.5px #CDB78C,0 3px 8px rgba(0,0,0,.35)}
+ .sc-back svg{width:24px;height:24px}
+ body.in-level .sc-back{display:none}
+ body:not(.in-level) #say{padding-right:52px}}
 </style>
 </head>
 <body>
-<a class="sc-back" href="../index.html" aria-label="Back to the games"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+<a class="sc-back" href="../../index.html" aria-label="Back to the Starcora homepage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5"/><path d="M6 10v9.5h4.5v-5.5h3v5.5H18V10"/></svg></a>
 <style>
 @font-face{font-family:"Andika";src:url(../../assets/fonts/andika-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Andika";src:url(../../assets/fonts/andika-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
@@ -585,5 +589,6 @@ async function play(name,port){playing=true;H=null;setHint();hush();curPort=port
   <b>Turn your phone upright to play</b>
   <span>Oro's game works best held tall</span>
 </div>
+<script>{const q=document.getElementById("quit");if(q){const f=()=>document.body.classList.toggle("in-level",!q.hidden);new MutationObserver(f).observe(q,{attributes:true,attributeFilter:["hidden"]});f()}}</script>
 </body>
 </html>
